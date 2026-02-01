@@ -1,0 +1,54 @@
+.footer-horizontal {
+  background: #000000; /* Nền đen sâu */
+  border-top: 1px solid #1a1a1a;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Flex lướt nhẹ gradient cho ID */
+.student-id {
+  font-weight: 900;
+  letter-spacing: -1px;
+  background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Thanh ngăn cách dọc */
+.divider-v {
+  width: 1px;
+  height: 25px;
+  background: #333;
+}
+
+.student-name {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #a1a1aa;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Badge kiểu ánh sáng Neon cho Assignment */
+.badge-glow {
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 242, 254, 0.3);
+  border-radius: 4px;
+  color: #00f2fe;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .footer-horizontal .d-flex {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .divider-v {
+    display: none;
+  }
+}
